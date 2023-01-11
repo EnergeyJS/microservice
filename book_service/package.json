@@ -51,9 +51,9 @@
     "supertest": "^3.3.0"
   },
   "scripts": {
-    "start": "node ./src/index.js",
-    "start:watch": "nodemon ./src/index.js",
-    "start:debug": "node ./src/index.js",
+    "start": "node init && node ./src/index.js",
+    "start:watch": "node init && nodemon ./src/index.js",
+    "start:debug": "node init && node ./src/index.js",
     "lint": "eslint --ext=.js src || true",
     "test": "NODE_ENV=test MONGO_HOST=localhost MONGO_PORT=27017 MONGO_USERNAME=uncount MONGO_PASSWORD=uncount",
     "test:watch": "NODE_ENV=test MONGO_HOST=mongodb://localhost/nrs-test jest --watch",
